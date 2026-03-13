@@ -4,6 +4,9 @@ AI-driven Tokenized KYC platform combined with cryptographically verifiable LLM 
 
 This repository demonstrates how identity verification systems and AI inference systems can be combined into a **trust-first architecture**.
 
+## Architecture
+![Tokenized KYC Architecture](architecture/tokenized_kyc_architecture.png)
+
 ## Components
 
 ### Tokenized KYC Agent
