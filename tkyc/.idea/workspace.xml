@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a6199995-2ba2-423a-8725-27516a0351d9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/tkyc.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/duplicate_checker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/extract_id.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/extract_id_verify.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/full_kyc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/layout.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/paddle_esrgan.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/quick-ocr.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/tmp.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/trocr.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc-ai/try_tessaract.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/atul_pan.png" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/doc-ai/quick-ocr.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3A3wY6YubHaytGkq2TRjzta7thd" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.extract_id.executor": "Run",
+    "Python.extract_id_verify.executor": "Run",
+    "Python.full_kyc.executor": "Run",
+    "Python.layout.executor": "Run",
+    "Python.paddle_esrgan.executor": "Run",
+    "Python.quick-ocr.executor": "Run",
+    "Python.trocr.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/media/avaish/aiwork/tkyc",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/images" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-babbdf50b680-746f403e7f0c-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.15989.155" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a6199995-2ba2-423a-8725-27516a0351d9" name="Changes" comment="" />
+      <created>1771834606266</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771834606266</updated>
+    </task>
+    <servers />
+  </component>
+</project>

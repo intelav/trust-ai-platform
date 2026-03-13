@@ -1,0 +1,18 @@
+# secrets
+key.json
+.env
+
+# images
+*.png
+*.jpg
+*.jpeg
+
+# python
+__pycache__/
+*.pyc
+
+# database
+*.db
+
+# system
+.DS_Store
